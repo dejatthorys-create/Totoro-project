@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head> <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michilong World</title>
+</head>
+    <style>
+    /* Estilo Global */
+    body {
+        font-family: 'Quicksand', sans-serif;
+        background-color: #fcf9f2;
+        background-image: radial-gradient(#d1e7c8 1px, transparent 1px);
+        background-size: 30px 30px; 
+        color: #4a4a4a;
+        margin: 0;
+        line-height: 1.8;
+        scroll-behavior: smooth;
+        /* Cursor de folha */
+        cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" style="font-size: 24px;"><text y="24">🍃</text></svg>'), auto;
+    }
+
+    /* Cabeçalho igual à imagem (Hero Section) */
+    header {
+        /* Imagem de fundo com um filtro escuro para o texto aparecer */
+        background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                    url(totoro.jpg.gif);
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh; /* Ocupa a tela toda */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        border-bottom: 8px solid #5d824e;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 3.5rem;
+        text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+    }
+
+    header p {
+        font-size: 1.2rem;
+        text-shadow: 1px 2px 5px rgba(0,0,0,0.5);
+        margin-bottom: 30px;
+    }
+
+    /* Menu em formato de botões (pílulas) */
+    nav ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        background: rgba(255, 255, 255, 0.2); /* Fundo transparente */
+        padding: 12px 25px;
+        border: 2px solid white;
+        border-radius: 50px; /* Formato pílula */
+        backdrop-filter: blur(5px); /* Efeito de vidro */
+        transition: 0.3s;
+        cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" style="font-size: 24px;"><text y="24">🌱</text></svg>'), pointer !important;
+    }
+
+    nav a:hover {
+        background: white;
+        color: #77a464;
+        transform: scale(1.05);
+    }
+
+    /* Seções e Rodapé permanecem conforme seu código */
+    section {
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: white;
+        border-radius: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    h2 { color: #77a464; border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; }
+
+    footer {
+        text-align: center;
+        padding: 40px;
+        background-color: #4a4a4a;
+        color: #ddd;
+    }
+
+    /* Animações e Folhas */
+    .soot-sprite { font-size: 2rem; display: inline-block; animation: bounce 2s infinite; }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+    
+    .folha {
+        position: fixed; top: -10px; z-index: 9999;
+        pointer-events: none; animation: cair 10s linear infinite;
+    }
+    @keyframes cair {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+</style>
+
+<body>
+    
+    <header>
+        <h1>Bem-vindo ao Michilong World!</h1>
+        <p>Inspirado na magia de My Neighbor Totoro</p>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre Mim</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#projetos">Projetos</a></li> 
+                <li><a href="#contacto">Contacto</a></li> </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="sobre-mim">
+            <h2>Sobre Mim</h2>
+            <p> 👋 Olá, bem-vindo(a)!
+            Sou estudante de Relações Internacionais, atualmente mergulhado nos desafios e teorias do 5º período.<br> Entre uma leitura sobre política externa e economia política, decidi abrir um novo terminal na minha vida: o da programação.
+
+            <br>     estou na fase do "veremos o que acontece", explorando códigos com a mesma curiosidade com que analiso o cenário global. <br>Acredito que o futuro da diplomacia e da análise internacional passa pelos dados, e estou aqui para descobrir como essas duas áreas podem conversar.</p>
+        </section>
+
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <p>🌟 Fora das Relações Internacionais e do Código...
+Para além dos estudos e dos terminais de programação, aqui está um pouco do que me faz feliz:
+
+<br>🎬 Cinema: Sou fã do Studio Ghibli. Existe algo de mágico naquelas animações, e Meu Amigo Totoro tem um lugar muito especial no meu coração.
+
+<br>🍱 Gastronomia: Se quiser me ganhar pelo estômago, o caminho é sushi ou arepas. Adoro essa mistura de sabores orientais e latinos!
+
+<br>📚 Estudo e Leitura: Sou uma eterna curiosa. Gosto de me perder em livros e aprender coisas novas constantemente (o que explica o meu novo vício em programar!).
+
+<br>💑 Vida Social: Valorizo muito o tempo de qualidade, especialmente saindo para passear e criar memórias com o meu namorado.</p>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <p><div style="text-align: center; margin-top: 20px;">
+    <span class="soot-sprite">⚫</span>
+    <span class="soot-sprite" style="animation-delay: 0.2s">⚫</span>
+    <span class="soot-sprite" style="animation-delay: 0.4s">⚫</span>
+    <p style="font-size: 0.8rem; color: #888;">(Os Susuwatari estão preparando os projetos...)</p>
+</div></p>
+        </section>
+
+        <section id="contacto">
+            <h2>dejatthorys@gmail.com</h2>
+        </section>
+        <section> 
+
+    </main>
+    <footer>
+        <p>Feito com ❤️ por Michilong</p>
+        <p>&copy; 2026. All rights reserved.</p>
+    </footer>
+<script>
+    function criarFolha() {
+        const folha = document.createElement('div');
+        folha.classList.add('folha');
+        folha.innerHTML = Math.random() > 0.5 ? '🍃' : '🍂';
+        folha.style.left = Math.random() * 100 + 'vw';
+        folha.style.animationDuration = (Math.random() * 5 + 5) + 's';
+        document.body.appendChild(folha);
+
+        setTimeout(() => { folha.remove(); }, 10000);
+    }
+    setInterval(criarFolha, 3000); // Cria uma folha a cada 3 segundos</script>
+</script>
+
+</body>
+</html>
